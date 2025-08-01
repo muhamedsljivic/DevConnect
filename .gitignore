@@ -1,39 +1,57 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# == FRONTEND (React Native / Expo) ==
+# Expo cache and builds
+frontend/.expo/
+frontend/.expo-shared/
+frontend/web-build/
+frontend/dist/
+frontend/expo-env.d.ts
 
-# dependencies
-node_modules/
+# Metro cache
+frontend/.metro-cache/
+frontend/.metro-health-check*
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# React Native platform-specific (iOS/Android)
+frontend/android/app/debug.keystore
+frontend/android/*.jks
+frontend/ios/build/
+frontend/ios/Pods/
+frontend/ios/*.xcworkspace
+frontend/ios/*.xcodeproj/
+frontend/ios/*.xcuserstate
+frontend/ios/*.mobileprovision
+frontend/ios/*.p8
+frontend/ios/*.p12
+frontend/ios/*.key
 
-# Native
-.kotlin/
+# Kotlin/Swift temp files
+frontend/.kotlin/
 *.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
 
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
+# TypeScript
 *.tsbuildinfo
 
+# macOS system files
+.DS_Store
+
+# PEM/SSL keys
+*.pem
+
+# VSCode settings (optional)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# == BACKEND ==
+backend/node_modules/
+backend/.env
+backend/.env.*.local
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# == LOG FILES ==
+*.log
+
+# == OTHER ==
 app-example
